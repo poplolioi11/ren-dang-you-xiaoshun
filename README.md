@@ -1,4 +1,4 @@
-# 人當有孝順父母之實（DRS 431236542） / Ren dang you xiaoshun fumu zhi shi: Transcription Dataset
+# 人當有孝順父母之實(哈佛燕京圖書館 DRS 431236542,1847 年刊本)轉錄 / Ren dang you xiaoshun fumu zhi shi: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 431236542，索書號 RAREB TA 1682.5 99。版面上方總題「耶穌教之道」，框內篇題「人當有孝順父母之實」。刊記作「丁未廈門刻」，館目定為 1847 年廈門刊，作者及出版者未詳。 [館目](https://id.lib.harvard.edu/alma/990081102530203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File:Harvard_drs_431236542_%E4%BA%BA%E7%95%B6%E6%9C%89%E5%AD%9D%E9%A0%86%E7%88%B6%E6%AF%8D%E4%B9%8B%E5%AF%A6.pdf&oldid=932570179) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:431236542)
 
@@ -32,3 +32,13 @@ Claude produced separate readings from the fixed images and reviewed 30 comparis
 曲宸宇（Chu, Chen-Yu）。2026。人當有孝順父母之實（DRS 431236542） / Ren dang you xiaoshun fumu zhi shi: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/ren-dang-you-xiaoshun/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24466099) · [系列 DOI](https://doi.org/10.5281/zenodo.24466098)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 1 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/ren-dang-you-xiaoshun/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
